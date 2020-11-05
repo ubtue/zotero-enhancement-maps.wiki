@@ -30,13 +30,13 @@ Im Zotero-vollautomatisches Verfahren haben die betroffenen Zss 3 Status, die in
 		○ wird auf prode=zota gesetzt, wenn Prüfung positiv verlief
 		
 	2. Wartestellung für Live-Schaltung
-		○ Zeder prodf=zotaw (+prode=zota)
+		○ Zeder prodf=zotaw (und prode=zota)
 		○ Keine manuelle oder semi-automatische Katalogisierung mehr vornehmen!
 		○ Warten auf Neuerscheinung eines Heftes, da aktuelles bereits im K10plus
 		○ Warten auf Translator-Aktualisierung auf Nu-Server
 		
 	3. Live-Schaltung
-		○ Zeder prodf=zota (+prode=zota)
+		○ Zeder prodf=zota (und prode=zota)
 		○ Meldung ans BSZ für Freischaltung
 		○ neue Hefte werden ins Produktionssystem des K10plus eingespielt (Abrufzeichen 8012=zota)
 [[up]](#Willkommen)
@@ -58,7 +58,8 @@ Bei allen Verfahren werden die Daten aus den HTML-Seiten der Artikel-Webseiten a
 			Vorprogrammierte Aktion wenn(=) Bedingungen
 			Vereinfacht übersetzt in diesem Beispiel: Schließe den Datensatz aus, wenn der Titel aus dem Wort Editorial besteht.
 			
-		Häufig angewendete RegEx-Operatoren
+		**Häufig angewendete RegEx-Operatoren**
+
 <table>
 <tr>
 <td>(i?)</td>
@@ -83,8 +84,8 @@ Bei allen Verfahren werden die Daten aus den HTML-Seiten der Artikel-Webseiten a
 		○ einfache Listen, die je nach programmierter Funktion bspw. bestimmte Begriffe aus Feldern ausschließen oder ISSNs einen bestimmten Wert zuordnen
 		○ Änderung von MA möglich
 		○ Für zotaut-Verfahren in Anwendung:
-			§ ISSN_to_SSG.map
-			§ author_name_blacklist.txt
+			- ISSN_to_SSG.map
+			- author_name_blacklist.txt
 [[up]](#Willkommen)
 
 

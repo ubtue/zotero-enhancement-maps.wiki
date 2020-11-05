@@ -53,20 +53,31 @@ Bei allen Verfahren werden die Daten aus den HTML-Seiten der Artikel-Webseiten a
 		○ Festlegung von RegEx-Regeln (Regular Expression) global oder pro Zs
 		○ Änderung von MA möglich
 		○ Dabei werden eine oder mehrere Bedingungen geprüft und eine vorprogrammierte Aktion bestimmt.
-			§ Bsp.-Syntax: 
-			<exclude_if_marc_field_245a = (?i)^Editorial\s$>
+			○ Bsp.-Syntax: 
+			`exclude_if_marc_field_245a = (?i)^Editorial\s$`
 			Vorprogrammierte Aktion wenn(=) Bedingungen
 			Vereinfacht übersetzt in diesem Beispiel: Schließe den Datensatz aus, wenn der Titel aus dem Wort Editorial besteht.
 			
 		Häufig angewendete RegEx-Operatoren
-			(i?)	Groß- oder Kleinschreibung bleiben unberücksichtigt ("Case sensitive" ausgeschalten)
-			^[String]	Wert muss exakt mit dem String beginnen
-			\s	1 beliebiges Leerzeichen
-			\s?	0 oder 1 beliebiges Leerzeichen (optional)
-			\b	1 Wort-Trennzeichen (Satzzeichen, Leerzeichen)
-			[String]$	Wert muss exakt mit dem String enden
-			[StringA]|[StringB]	Oder-Operator
-				Weitere Operatoren nachlesbar über 
+<table>
+<tr>
+<td>(i?)</td>
+<td>Groß- oder Kleinschreibung bleiben unberücksichtigt ("Case sensitive" ausgeschalten)</td>
+</tr>
+<tr><td>^[String]</td>
+<td>Wert muss exakt mit dem String beginnen</td></tr>
+<tr><td>\s</td>
+<td>1 beliebiges Leerzeichen</td></tr>
+<tr><td>\s?</td>
+<td>0 oder 1 beliebiges Leerzeichen (optional)</td></tr>
+<tr><td>\b</td>
+<td>1 Wort-Trennzeichen (Satzzeichen, Leerzeichen)</td></tr>
+<tr><td>[String]$</td>
+<td>Wert muss exakt mit dem String enden</td></tr>
+<tr><td>[StringA]|[StringB]</td>
+<td>StringA oder StringB</td></tr>
+
+</table> 
 		
 	- zotero-enhancement-maps (https://github.com/ubtue/zotero-enhancement-maps)
 		○ einfache Listen, die je nach programmierter Funktion bspw. bestimmte Begriffe aus Feldern ausschließen oder ISSNs einen bestimmten Wert zuordnen
@@ -88,9 +99,9 @@ Bei allen Verfahren werden die Daten aus den HTML-Seiten der Artikel-Webseiten a
 
 	- Meist lösbar über RegEx-Regel in harvester.conf
 		○ Erkennungsmerkmal im Titel und/oder Keyword
-			§ Bsp.: <zotero_review_regex = (?i)^Book\s+Reviews?>
+			§ Bsp.: `zotero_review_regex = (?i)^Book\s+Reviews?`
 		○ Bei vorhandenem Keyword (5520 bzw. Marc-650) wie bswp. wird diese entfernt:
-			§ Bsp.: <remove_marc_field_650a = (?i)^Book\s+Reviews?$>
+			§ Bsp.: `remove_marc_field_650a = (?i)^Book\s+Reviews?$`
 	- Wenn nicht mit RegEx lösbar, dann möglicherweise über Translator-Anpassung lösbar
 		○ Klärung mit IT
 
@@ -101,7 +112,7 @@ Bei allen Verfahren werden die Daten aus den HTML-Seiten der Artikel-Webseiten a
 	
 ### Abstracts (Pica-4207, Marc-520)
 
-	- Bei mehr als einem Abstract kommt folgende globale Einstellung zum Einsatz
-	- add_marc_field_520  = "5203 \037a%abs%"
+	- Bei mehr als einem Abstract kommt folgende globale Einstellung zum Einsatz:
+`add_marc_field_520  = "5203 \037a%abs%"`
 
 [[up]](#Willkommen)

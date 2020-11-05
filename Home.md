@@ -4,7 +4,7 @@
 Diese Seite soll einen Überblick über das vollautomatische Zotero-Verfahren geben.
 
 * [Methoden](#Methoden)
-* [Zs-Status](#Zs-Status)
+* [Zs-Status in Zeder](#Zs-Status)
 * [Datenkorrektur](#Datenkorrektur)
 * [Datenkorrektur Anwendungsbeispiele](#DatenkorrekturAnwendungsbeispiele)
 
@@ -19,7 +19,7 @@ Innerhalb des Zotero-vollautomatischen Verfahrens (kurz: zotaut-Verfahren) werde
 Zum jetzigen Stand (2020) wird nur die RSS-Methode angewandt. Die Voraussetzung ist ein RSS-Link der Online-Zeitschrift gibt (Zeder-Spalte rss). Der Vorteil hierbei ist außerdem, dass das Verfahren erst angestoßen wird, wenn der Verlag über den RSS-Feed neue Artikel bekannt gibt.  (STIMMT DAS?)
 <br />[[up]](#Willkommen)
 
-# <a name="Zs-Status">Status</a>
+# <a name="Zs-Status">Status in Zeder</a>
 Im Zotero-vollautomatisches Verfahren haben die betroffenen Zss 3 Status, die in folgender Reihenfolge aktiv sind:
 
 	1. Eignungsprüfung

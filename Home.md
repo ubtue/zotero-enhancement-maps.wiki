@@ -2,3 +2,6 @@
 
 Willkommen zum zotero-enhancement-maps Wiki!
 
+
+***
+[[my internal link|internal-ref]] 

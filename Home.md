@@ -1,10 +1,12 @@
 ![](http://blog.ncce.org/wp-content/uploads/2014/09/website_under_construction1.png)
 
-Willkommen zum zotero-enhancement-maps Wiki!
+<a name="Willkommen">Willkommen zum zotero-enhancement-maps Wiki!</a>
+
 
 * [Methoden](#Methoden)
 * [Zs-Status](#Zs-Status)
 * [Datenkorrektur](#Datenkorrektur)
+* [Datenkorrektur Anwendungsbeispiele](#DatenkorrekturAnwendungsbeispiele)
 
 
 # <a name="Methoden">Methoden</a> 
@@ -15,6 +17,7 @@ Innerhalb des Zotero-vollautomatischen Verfahrens (zotaut-Verfahren) werden 3 Me
 	3. Direct
 
 Zum jetzigen Stand (2020) wird nur die RSS-Methode angewandt. Die Voraussetzung ist ein RSS-Link der Online-Zeitschrift gibt (Zeder-Spalte rss). Der Vorteil hierbei ist außerdem, dass das Verfahren erst angestoßen wird, wenn der Verlag über den RSS-Feed neue Artikel bekannt gibt.  (STIMMT DAS?)
+[[up]](#Willkommen)
 
 # <a name="Zs-Status">Status</a>
 Im Zotero-vollautomatisches Verfahren haben die betroffenen Zss 3 Status, die in folgender Reihenfolge aktiv sind:
@@ -36,7 +39,7 @@ Im Zotero-vollautomatisches Verfahren haben die betroffenen Zss 3 Status, die in
 		○ Zeder prodf=zota (+prode=zota)
 		○ Meldung ans BSZ für Freischaltung
 		○ neue Hefte werden ins Produktionssystem des K10plus eingespielt (Abrufzeichen 8012=zota)
-
+[[up]](#Willkommen)
 
 # <a name="Datenkorrektur">Datenkorrektur</a>
 Bei allen Verfahren werden die Daten aus den HTML-Seiten der Artikel-Webseiten als Grundlage genommen und können über 3 Wege an die formalen Katalogisierungsanforderungen angepasst werden:
@@ -71,9 +74,10 @@ Bei allen Verfahren werden die Daten aus den HTML-Seiten der Artikel-Webseiten a
 		○ Für zotaut-Verfahren in Anwendung:
 			§ ISSN_to_SSG.map
 			§ author_name_blacklist.txt
+[[up]](#Willkommen)
 
 
-Datenkorrektur Anwendungsbeispiele
+# <a name="DatenkorrekturAnwendungsbeispiele">Datenkorrektur Anwendungsbeispiele</a>
 
 Unerwünschte Zusätze bei VerfasserInnen-Namen (Pica-3000, -3010, Marc-100, -700)
 	- bspw. Berufs-, oder Funktionsbezeichnung
@@ -95,3 +99,4 @@ Spracherkennung (Pica-1500, Marc-041)
 Abstracts (Pica-4207, Marc-520)
 	- Bei mehr als einem Abstract kommt folgende globale Einstellung zum Einsatz
 	- add_marc_field_520  = "5203 \037a%abs%"
+[[up]](#Willkommen)

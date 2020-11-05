@@ -10,7 +10,7 @@ Diese Seite soll einen Überblick über das vollautomatische Zotero-Verfahren ge
 
 
 # <a name="Methoden">Methoden</a> 
-Innerhalb des Zotero-vollautomatischen Verfahrens (zotaut-Verfahren) werden 3 Methoden unterschieden, mit denen die Daten von den Webseiten gelesen werden:
+Innerhalb des Zotero-vollautomatischen Verfahrens (zotaut-Verfahren) werden 3 Methoden unterschieden, mit denen die Daten von den Webseiten "gesammelt" werden:
 
 	1. RSS
 	2. Crawl

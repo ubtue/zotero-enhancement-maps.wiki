@@ -5,3 +5,7 @@ Willkommen zum zotero-enhancement-maps Wiki!
 
 ***
 [[my internal link|internal-ref]] 
+
+internal-ref
+
+my internal link

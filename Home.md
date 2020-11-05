@@ -80,10 +80,12 @@ Bei allen Verfahren werden die Daten aus den HTML-Seiten der Artikel-Webseiten a
 # <a name="DatenkorrekturAnwendungsbeispiele">Datenkorrektur Anwendungsbeispiele</a>
 
 Unerwünschte Zusätze bei VerfasserInnen-Namen (Pica-3000, -3010, Marc-100, -700)
+
 	- bspw. Berufs-, oder Funktionsbezeichnung
 	- Ergänzung des unerwünschten Zusatzes in Enhancement.map: "author_name_blacklist.txt"
 
 Rezensionserkennung (Pica-1131, Marc-655)
+
 	- Meist lösbar über RegEx-Regel in harvester.conf
 		○ Erkennungsmerkmal im Titel und/oder Keyword
 			§ Bsp.: <zotero_review_regex = (?i)^Book\s+Reviews?>
@@ -93,10 +95,13 @@ Rezensionserkennung (Pica-1131, Marc-655)
 		○ Klärung mit IT
 
 Spracherkennung (Pica-1500, Marc-041)
+
 	- Verfahren noch offen
 	- Zeder-Spalte sprz -> Eintragung in config
 	
 Abstracts (Pica-4207, Marc-520)
+
 	- Bei mehr als einem Abstract kommt folgende globale Einstellung zum Einsatz
 	- add_marc_field_520  = "5203 \037a%abs%"
+
 [[up]](#Willkommen)

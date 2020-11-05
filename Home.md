@@ -17,7 +17,7 @@ Innerhalb des Zotero-vollautomatischen Verfahrens (zotaut-Verfahren) werden 3 Me
 	3. Direct
 
 Zum jetzigen Stand (2020) wird nur die RSS-Methode angewandt. Die Voraussetzung ist ein RSS-Link der Online-Zeitschrift gibt (Zeder-Spalte rss). Der Vorteil hierbei ist außerdem, dass das Verfahren erst angestoßen wird, wenn der Verlag über den RSS-Feed neue Artikel bekannt gibt.  (STIMMT DAS?)
-[[up]](#Willkommen)
+<br />[[up]](#Willkommen)
 
 # <a name="Zs-Status">Status</a>
 Im Zotero-vollautomatisches Verfahren haben die betroffenen Zss 3 Status, die in folgender Reihenfolge aktiv sind:

@@ -1,7 +1,7 @@
 ![](http://blog.ncce.org/wp-content/uploads/2014/09/website_under_construction1.png)
 
 <a name="Willkommen">Willkommen zum zotero-enhancement-maps Wiki!</a>
-
+Diese Seite soll einen Überblick über das vollautomatische Zotero-Verfahren bieten.
 
 * [Methoden](#Methoden)
 * [Zs-Status](#Zs-Status)

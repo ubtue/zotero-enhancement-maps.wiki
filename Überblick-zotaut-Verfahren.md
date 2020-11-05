@@ -12,9 +12,9 @@ Diese Seite soll einen Überblick über das vollautomatische Zotero-Verfahren ge
 # <a name="Methoden">Methoden</a> 
 Innerhalb des Zotero-vollautomatischen Verfahrens (kurz: zotaut-Verfahren) werden 3 Methoden unterschieden, mit denen die Daten von den Webseiten "gesammelt" werden:
 
-	1. RSS
-	2. Crawl
-	3. Direct
+1. RSS
+2. Crawl
+3. Direct
 
 Zum jetzigen Stand (2020) wird nur die RSS-Methode angewandt. Die Voraussetzung ist ein RSS-Link der Online-Zeitschrift gibt (Zeder-Spalte rss). Der Vorteil hierbei ist außerdem, dass das Verfahren erst angestoßen wird, wenn der Verlag über den RSS-Feed neue Artikel bekannt gibt.  **(STIMMT DAS?)**
 <br />[[up]](#Willkommen)
@@ -22,38 +22,39 @@ Zum jetzigen Stand (2020) wird nur die RSS-Methode angewandt. Die Voraussetzung 
 # <a name="Zs-Status">Status in Zeder</a>
 Im Zotero-vollautomatisches Verfahren haben die betroffenen Zss 3 Status, die in folgender Reihenfolge aktiv sind:
 
-	1. Eignungsprüfung
-		○ Zeder prode=zotat
-		○ Prüfung der marcxml-Datei auf den Servern Benu und Nu (Abfrage möglich per RSS, Crawl oder gezielter URL-Eingabe)
-		○ Prüfung der Daten auf einer Testmaschine des BSZ (K10plus-Zugang)
-			§ Dazugehörige Marcxml-Dateien finden sich im Ordner Default-Test
-		○ wird auf prode=zota gesetzt, wenn Prüfung positiv verlief
+**1. Eignungsprüfung**
+- Zeder prode=zotat
+- Prüfung der marcxml-Datei auf den Servern Benu und Nu (Abfrage möglich per RSS, Crawl oder gezielter URL-Eingabe)
+- Prüfung der Daten auf einer Testmaschine des BSZ (K10plus-Zugang)
+	* Dazugehörige Marcxml-Dateien finden sich im Ordner Default-Test
+- wird auf prode=zota gesetzt, wenn Prüfung positiv verlief
 		
-	2. Wartestellung für Live-Schaltung
-		○ Zeder prodf=zotaw (und prode=zota)
-		○ Keine manuelle oder semi-automatische Katalogisierung mehr vornehmen!
-		○ Warten auf Neuerscheinung eines Heftes, da aktuelles bereits im K10plus
-		○ Warten auf Translator-Aktualisierung auf Nu-Server
+**2. Wartestellung für Live-Schaltung**
+- Zeder prodf=zotaw (und prode=zota)
+- Keine manuelle oder semi-automatische Katalogisierung mehr vornehmen!
+- Warten auf Neuerscheinung eines Heftes, da aktuelles bereits im K10plus
+- Warten auf Translator-Aktualisierung auf Nu-Server
 		
-	3. Live-Schaltung
-		○ Zeder prodf=zota (und prode=zota)
-		○ Meldung ans BSZ für Freischaltung
-		○ neue Hefte werden ins Produktionssystem des K10plus eingespielt (Abrufzeichen 8012=zota)
+**3. Live-Schaltung**
+- Zeder prodf=zota (und prode=zota)
+- Meldung ans BSZ für Freischaltung
+- neue Hefte werden ins Produktionssystem des K10plus eingespielt (Abrufzeichen 8012=zota)
+
 [[up]](#Willkommen)
 
 # <a name="Datenkorrektur">Datenkorrektur</a>
 Bei allen Verfahren werden die Daten aus den HTML-Seiten der Artikel-Webseiten als Grundlage genommen und können über 3 Wege an die formalen Katalogisierungsanforderungen angepasst werden:
 
-	- Translator
-		○ definiert wie die HTML-Daten für einzelne Formal-Felder interpretiert werden sollen (EVTL NOCH MEHR?)
-		○ Erstellung und Änderung von der IT
-		○ Greift für einzelne Zs-Webseiten oder bei gleicher Datenstruktur für mehrere Verlags-Seiten
+- Translator
+	- definiert wie die HTML-Daten für einzelne Formal-Felder interpretiert werden sollen (EVTL NOCH MEHR?)
+	- Erstellung und Änderung von der IT
+	- Greift für einzelne Zs-Webseiten oder bei gleicher Datenstruktur für mehrere Verlags-Seiten
 		
-	- Zotero_harvester.conf-Datei (https://github.com/ubtue/zotero-enhancement-maps/blob/master/zotero_harvester.conf)
-		○ Festlegung von RegEx-Regeln (Regular Expression) global oder pro Zs
-		○ Änderung von MA möglich
-		○ Dabei werden eine oder mehrere Bedingungen geprüft und eine vorprogrammierte Aktion bestimmt.
-			○ Bsp.-Syntax: 
+- Zotero_harvester.conf-Datei (https://github.com/ubtue/zotero-enhancement-maps/blob/master/zotero_harvester.conf)
+	- Festlegung von RegEx-Regeln (Regular Expression) global oder pro Zs
+	- Änderung von MA möglich
+	- Dabei werden eine oder mehrere Bedingungen geprüft und eine vorprogrammierte Aktion bestimmt.
+		* Bsp.-Syntax: 
 			`exclude_if_marc_field_245a = (?i)^Editorial\s$`
 			Vorprogrammierte Aktion wenn(=) Bedingungen
 			Vereinfacht übersetzt in diesem Beispiel: Schließe den Datensatz aus, wenn der Titel aus dem Wort Editorial besteht.
@@ -80,10 +81,10 @@ Bei allen Verfahren werden die Daten aus den HTML-Seiten der Artikel-Webseiten a
 
 </table> 
 		
-	- zotero-enhancement-maps (https://github.com/ubtue/zotero-enhancement-maps)
-		○ einfache Listen, die je nach programmierter Funktion bspw. bestimmte Begriffe aus Feldern ausschließen oder ISSNs einen bestimmten Wert zuordnen
-		○ Änderung von MA möglich
-		○ Für zotaut-Verfahren in Anwendung:
+- zotero-enhancement-maps (https://github.com/ubtue/zotero-enhancement-maps)
+		- einfache Listen, die je nach programmierter Funktion bspw. bestimmte Begriffe aus Feldern ausschließen oder ISSNs einen bestimmten Wert zuordnen
+		- Änderung von MA möglich
+		- Für zotaut-Verfahren in Anwendung:
 			- ISSN_to_SSG.map
 			- author_name_blacklist.txt
 [[up]](#Willkommen)
@@ -93,27 +94,27 @@ Bei allen Verfahren werden die Daten aus den HTML-Seiten der Artikel-Webseiten a
 
 ### Unerwünschte Zusätze bei VerfasserInnen-Namen (Pica-3000, -3010, Marc-100, -700)
 
-	- bspw. Berufs-, oder Funktionsbezeichnung
-	- Ergänzung des unerwünschten Zusatzes in Enhancement.map: "author_name_blacklist.txt"
+- bspw. Berufs-, oder Funktionsbezeichnung
+- Ergänzung des unerwünschten Zusatzes in Enhancement.map: "author_name_blacklist.txt"
 
 ### Rezensionserkennung (Pica-1131, Marc-655)
 
-	- Meist lösbar über RegEx-Regel in harvester.conf
-		○ Erkennungsmerkmal im Titel und/oder Keyword
-			§ Bsp.: `zotero_review_regex = (?i)^Book\s+Reviews?`
-		○ Bei vorhandenem Keyword (5520 bzw. Marc-650) wie bswp. wird diese entfernt:
-			§ Bsp.: `remove_marc_field_650a = (?i)^Book\s+Reviews?$`
-	- Wenn nicht mit RegEx lösbar, dann möglicherweise über Translator-Anpassung lösbar
-		○ Klärung mit IT
+- Meist lösbar über RegEx-Regel in harvester.conf
+	- Erkennungsmerkmal im Titel und/oder Keyword
+		*  Bsp.: `zotero_review_regex = (?i)^Book\s+Reviews?`
+	- Bei vorhandenem Keyword (5520 bzw. Marc-650) wie bswp. wird diese entfernt:
+		*  Bsp.: `remove_marc_field_650a = (?i)^Book\s+Reviews?$`
+- Wenn nicht mit RegEx lösbar, dann möglicherweise über Translator-Anpassung lösbar
+	- Klärung mit IT
 
 ### Spracherkennung (Pica-1500, Marc-041)
 
-	- Verfahren noch offen
-	- Zeder-Spalte sprz -> Eintragung in config
+- Verfahren noch offen
+- Zeder-Spalte sprz -> Eintragung in config
 	
 ### Abstracts (Pica-4207, Marc-520)
 
-	- Bei mehr als einem Abstract kommt folgende globale Einstellung zum Einsatz:
+- Bei mehr als einem Abstract kommt folgende globale Einstellung zum Einsatz:
 `add_marc_field_520  = "5203 \037a%abs%"`
 
 [[up]](#Willkommen)

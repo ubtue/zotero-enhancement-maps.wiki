@@ -109,9 +109,15 @@ Bei allen Verfahren werden die Daten aus den HTML-Seiten der Artikel-Webseiten a
 
 ### Spracherkennung (Pica-1500, Marc-041)
 
-* Verfahren noch offen
-* Zeder-Spalte sprz -> Eintragung in config
-	
+
+* Zeder-Spalte sprz führt zur Eintragung in config
+* über sogenannte n-Strings wird der Haupttitel (+Zusatz????) maschinell auf Übereinstimmung der angegebenen Sprachen in der config geprüft und dabei wird ein Wert ausgegeben zu wie viel Prozent dieses Ergebnis wahrscheinlich ist?
+* mögliche Ergebnisse:
+- übermittelte Sprache der Website und maschinell ermittelte Sprache stimmen überein -> Sprache wird übernommen
+- keine übermittelte Sprache der Website vorhanden -> maschinell ermittelte Sprache wird übernommen
+- stimmen bermittelte Sprache der Website und maschinell ermittelte Sprache nicht überein, wird keine Sprache vergeben und durch die QA Settings (siehe unten) wird dieser Datensatz nicht eingespielt, sondern landet in den Error-Dateien, da der Tag 041 Sprachcode ein gesetztes Kriterium ist, welches immer vorhanden sein muss.
+- falls ermittelte Sprache übernommen werden könnte, die Ergebnisse bei mehrsprachigen Zss jedoch nicht eindeutig sind, wird keine Sprache gesetzt (hier gibt es Schwellwert der Übereinstimmung)
+
 ### Abstracts (Pica-4207, Marc-520)
 
 * Bei mehr als einem Abstract kommt folgende globale Einstellung zum Einsatz:

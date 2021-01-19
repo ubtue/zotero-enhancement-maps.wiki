@@ -24,7 +24,7 @@ Im Zotero-vollautomatisches Verfahren haben die betroffenen Zss 3 Status, die in
 
 **1. Eignungsprüfung**
 * Zeder prode=zotat
-* Prüfung der marcxml-Datei auf den Servern Benu und Nu (Abfrage möglich per RSS, Crawl oder gezielter URL-Eingabe)
+* Prüfung der marcxml-Datei auf den Test-Server Nu (Abfrage möglich per RSS, Crawl oder gezielter URL-Eingabe)
 * Prüfung der Daten auf einer Testmaschine des BSZ (K10plus-Zugang)
 	* Dazugehörige Marcxml-Dateien finden sich im Ordner Default-Test
 * wird auf prode=zota gesetzt, wenn Prüfung positiv verlief

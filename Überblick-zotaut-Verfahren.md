@@ -7,7 +7,7 @@ Diese Seite soll einen Überblick über das vollautomatische Zotero-Verfahren ge
 * [Zs-Status in Zeder](#Zs-Status)
 * [Datenkorrektur](#Datenkorrektur)
 * [Datenkorrektur Anwendungsbeispiele](#DatenkorrekturAnwendungsbeispiele)
-
+* [QA Settings](#QASettings)
 
 # <a name="Methoden">Methoden</a> 
 Innerhalb des Zotero-vollautomatischen Verfahrens (kurz: zotaut-Verfahren) werden 3 Methoden unterschieden, mit denen die Daten von den Webseiten "gesammelt" werden:
@@ -116,5 +116,7 @@ Bei allen Verfahren werden die Daten aus den HTML-Seiten der Artikel-Webseiten a
 
 * Bei mehr als einem Abstract kommt folgende globale Einstellung zum Einsatz:
 `add_marc_field_520  = "5203 \037a%abs%"`
+
+# <a name="QA Settings">QA Settings</a>
 
 [[up]](#Willkommen)

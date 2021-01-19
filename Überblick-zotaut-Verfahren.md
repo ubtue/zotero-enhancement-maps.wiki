@@ -6,7 +6,7 @@ Diese Seite soll einen Überblick über das vollautomatische Zotero-Verfahren ge
 * [Methoden](#Methoden)
 * [Zs-Status in Zeder](#Zs-Status)
 * [Datenkorrektur](#Datenkorrektur)
-* [Datenkorrektur Anwendungsbeispiele](#DatenkorrekturAnwendungsbeispiele)
+* * [Datenkorrektur Anwendungsbeispiele](#DatenkorrekturAnwendungsbeispiele)
 * [QA Settings](#QASettings)
 
 # <a name="Methoden">Methoden</a> 
@@ -90,7 +90,7 @@ Bei allen Verfahren werden die Daten aus den HTML-Seiten der Artikel-Webseiten a
 [[up]](#Willkommen)
 
 
-# <a name="DatenkorrekturAnwendungsbeispiele">Datenkorrektur Anwendungsbeispiele</a>
+## <a name="DatenkorrekturAnwendungsbeispiele">Datenkorrektur Anwendungsbeispiele</a>
 
 ### Unerwünschte Zusätze bei VerfasserInnen-Namen (Pica-3000, -3010, Marc-100, -700)
 
@@ -122,6 +122,8 @@ Bei allen Verfahren werden die Daten aus den HTML-Seiten der Artikel-Webseiten a
 
 * Bei mehr als einem Abstract kommt folgende globale Einstellung zum Einsatz:
 `add_marc_field_520  = "5203 \037a%abs%"`
+
+[[up]](#Willkommen)
 
 # <a name="QASettings">QA Settings</a>
 

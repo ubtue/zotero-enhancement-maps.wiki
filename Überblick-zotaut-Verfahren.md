@@ -33,7 +33,7 @@ Im Zotero-vollautomatisches Verfahren haben die betroffenen Zss 3 Status, die in
 * Zeder prodf=zotaw (und prode=zota)
 * Keine manuelle oder semi-automatische Katalogisierung mehr vornehmen!
 * Warten auf Neuerscheinung eines Heftes, da aktuelles bereits im K10plus
-* Warten auf Translator-Aktualisierung auf Nu-Server
+* Warten auf Translator-Aktualisierung vom Nu-Server auf das Live-System ub28
 		
 **3. Live-Schaltung**
 * Zeder prodf=zota (und prode=zota)

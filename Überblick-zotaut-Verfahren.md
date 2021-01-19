@@ -117,6 +117,6 @@ Bei allen Verfahren werden die Daten aus den HTML-Seiten der Artikel-Webseiten a
 * Bei mehr als einem Abstract kommt folgende globale Einstellung zum Einsatz:
 `add_marc_field_520  = "5203 \037a%abs%"`
 
-# <a name="QA Settings">QA Settings</a>
+# <a name="QASettings">QA Settings</a>
 
 [[up]](#Willkommen)

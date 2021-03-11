@@ -16,7 +16,7 @@ Innerhalb des Zotero-vollautomatischen Verfahrens (kurz: zotaut-Verfahren) werde
 2. Crawl
 3. Direct
 
-Zum jetzigen Stand (2020) wird nur die RSS-Methode angewandt. Die Voraussetzung ist ein RSS-Link der Online-Zeitschrift gibt (Zeder-Spalte rss). Der Vorteil hierbei ist außerdem, dass das Verfahren erst angestoßen wird, wenn der Verlag über den RSS-Feed neue Artikel bekannt gibt.  **(STIMMT DAS?)**
+Zum jetzigen Stand (2020) wird nur die RSS-Methode angewandt. Die Voraussetzung ist ein RSS-Link der Online-Zeitschrift (Zeder-Spalte rss). Der Vorteil hierbei ist außerdem, dass das Verfahren erst angestoßen wird, wenn der Verlag über den RSS-Feed neue Artikel bekannt gibt.  **(STIMMT DAS?)**
 <br />[[up]](#Willkommen)
 
 # <a name="Zs-Status">Status in Zeder</a>
